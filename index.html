@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - Nitesh Kumar</title>
+  <!-- This line connects your HTML to your CSS file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <header>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <h1><b>Hello, I'm Nitesh Kumar</b></h1>
+    <p>I am a B.Tech CSE student at KRMU.</p>
+  </header>
+  
+  <main>
+    <!-- About Section -->
+    <section id="about">
+      <img src="https://www.bing.com/th/id/OIP.hGSCbXlcOjL_9mmzerqAbQHaHa?w=193&h=193&c=8&rs=1&qlt=90&o=6&dpr=1.3&pid=ImgAns&rm=2" alt="Profile Picture" width="200" height="200">
+      <div>
+        <h2>About Me</h2>
+        <p>I'm Nitesh Kumar, a B.Tech Computer Science Engineering student. I'm interested in technology, coding, and software development. Currently, I'm learning Python and web development.</p>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+      <h2>Featured Projects</h2>
+
+      <article>
+        <h3>Portfolio Website</h3>
+        <p>A personal one-page website to showcase my bio, skills, and contact details.</p>
+      </article>
+
+      <article>
+        <h3>Python Beginner Programs</h3>
+        <p>A collection of simple Python programs.</p>
+      </article>
+    </section>
+
+    <!-- Skills Table Section -->
+    <section id="skills">
+      <h2>Technical Skills & Tools</h2>
+      <table>
+        <thead>
+            <tr>
+                <th>HTML</th>
+                <th>CSS</th>
+                <th>JAVA</th>
+                <th>PYTHON</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Beginner</td>
+                <td>Beginner</td>
+                <td>Beginner</td>
+                <td>Beginner</td>
+            </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <p>Feel free to reach out if you'd like to collaborate, ask a question, or just say hello!</p>
+      
+      <form action="" method="POST">
+        <div>
+          <label for="name">Full Name:</label>
+          <input type="text" id="name" name="name" placeholder="Nitesh Kumar" required>
+        </div>
+
+        <div>
+          <label for="email">Email Address:</label>
+          <input type="email" id="email" name="email" placeholder="john.doe@example.com" required>
+        </div>
+
+        <div>
+          <label for="subject">Subject:</label>
+          <input type="text" id="subject" name="subject" placeholder="Project Inquiry" required>
+        </div>
+
+        <div>
+          <label for="message">Your Message:</label>
+          <textarea id="message" name="message" placeholder="Write your message here..." required></textarea>
+        </div>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>Made by Nitesh Kumar</p>
+  </footer>
+</body>
+</html>

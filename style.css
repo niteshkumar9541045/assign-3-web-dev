@@ -1,0 +1,144 @@
+/* Basic Reset */
+* {
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+  background-color: #ffffff; /* Clean white background like a document */
+  color: #000000;
+  text-align: center; /* Centers almost everything to match the screen */
+  margin: 0;
+  padding: 20px;
+}
+
+/* Keeping it contained in the middle of the page */
+main, header, footer {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Re-enabling the horizontal lines you originally had in your HTML */
+hr {
+  border: none;
+  border-top: 1px solid #b3b3b3; /* Thin gray lines matching the board */
+  margin: 25px 0;
+}
+
+/* Navigation */
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #1a428a; /* Dark blue links */
+  font-weight: bold;
+}
+
+/* Marquee setup */
+marquee {
+  background-color: #1a428a;
+  color: white !important;
+  padding: 5px;
+  margin-bottom: 20px;
+}
+
+/* Profile Image */
+#about img {
+  border-radius: 50%;
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto 15px auto;
+}
+
+/* Projects styling (Centered blocks with light background) */
+#projects article {
+  background-color: #f8f9fa; /* Very faint gray background */
+  border: 1px solid #e0e0e0;
+  padding: 15px;
+  margin-bottom: 15px;
+  width: 70%;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 5px;
+}
+
+#projects h3 {
+  margin-top: 0;
+}
+
+/* Skills Table (Matches the blue header from the board exactly) */
+table {
+  width: 70%;
+  margin: 0 auto;
+  border-collapse: collapse; /* Makes the borders single-line */
+}
+
+th, td {
+  border: 1px solid #000000; /* Solid black grid lines */
+  padding: 8px;
+  text-align: center;
+  font-size: 14px;
+}
+
+th {
+  background-color: #1a428a; /* Dark blue header row */
+  color: white;
+}
+
+/* Contact Form (Aligned neatly left-to-right like the image) */
+form {
+  width: 70%;
+  margin: 0 auto;
+  text-align: left; 
+}
+
+form div {
+  display: flex; /* This aligns the label and input side-by-side */
+  margin-bottom: 12px;
+  align-items: center;
+}
+
+label {
+  width: 100px; /* Fixed width so all the text boxes line up perfectly vertically */
+  font-weight: bold;
+  font-size: 14px;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+  flex: 1; /* Makes the input stretch to fill the remaining space */
+  padding: 6px;
+  border: 1px solid #767676;
+  border-radius: 3px;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 50px;
+}
+
+/* Submit Button */
+button {
+  background-color: #1a428a; /* Dark blue button matching the table header */
+  color: white;
+  border: none;
+  border-radius: 3px;
+  padding: 6px 30px;
+  margin-top: 10px;
+  cursor: pointer;
+  display: block;
+  margin: 10px auto; /* Centers the button at the bottom */
+}
+
+button:hover {
+  background-color: #0d2a5e;
+}
